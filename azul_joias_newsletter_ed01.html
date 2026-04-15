@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Azul Joias — Você merece brilhar hoje (e sempre)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background-color: #f4f0eb;
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    color: #2c2622;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 32px 16px;
+  }
+
+  /* Header */
+  .header {
+    background-color: #1a2a3a;
+    padding: 40px 48px 32px;
+    text-align: center;
+    border-radius: 4px 4px 0 0;
+  }
+
+  .logo-wordmark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: 0.22em;
+    color: #d4b896;
+    text-transform: uppercase;
+  }
+
+  .logo-sub {
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.3em;
+    color: #8a9aaa;
+    text-transform: uppercase;
+    margin-top: 6px;
+  }
+
+  .header-divider {
+    width: 40px;
+    height: 1px;
+    background: #d4b896;
+    margin: 20px auto 0;
+    opacity: 0.5;
+  }
+
+  /* Tagline banner */
+  .tagline-banner {
+    background-color: #d4b896;
+    padding: 14px 32px;
+    text-align: center;
+  }
+
+  .tagline-banner p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    color: #1a2a3a;
+    text-transform: uppercase;
+  }
+
+  /* Body */
+  .body {
+    background-color: #ffffff;
+    padding: 48px 48px 40px;
+  }
+
+  .greeting {
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    color: #8a7a6a;
+    margin-bottom: 20px;
+  }
+
+  .intro-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #2c2622;
+    margin-bottom: 12px;
+  }
+
+  .body-text {
+    font-family: 'Jost', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.8;
+    color: #4a3f38;
+    margin-bottom: 16px;
+  }
+
+  /* Section heading */
+  .section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 36px 0 16px;
+  }
+
+  .section-heading-line {
+    flex: 1;
+    height: 1px;
+    background: #e8e0d8;
+  }
+
+  .section-heading-text {
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    color: #b09a88;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  /* Story block */
+  .story-block {
+    border-left: 2px solid #d4b896;
+    padding: 16px 20px;
+    background: #faf7f4;
+    margin: 20px 0;
+  }
+
+  .story-block p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #2c2622;
+  }
+
+  /* CTA Button */
+  .cta-wrap {
+    text-align: center;
+    margin: 28px 0;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background-color: #1a2a3a;
+    color: #d4b896 !important;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 14px 40px;
+    border-radius: 2px;
+  }
+
+  /* Tip block */
+  .tip-block {
+    background: #f4f0eb;
+    border-radius: 4px;
+    padding: 24px 28px;
+    margin: 8px 0;
+  }
+
+  .tip-label {
+    font-family: 'Jost', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    color: #b09a88;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .tip-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #2c2622;
+    margin-bottom: 10px;
+  }
+
+  /* Coupon block */
+  .coupon-block {
+    border: 1.5px dashed #d4b896;
+    border-radius: 4px;
+    padding: 28px;
+    text-align: center;
+    margin: 8px 0;
+    background: #fffdf9;
+  }
+
+  .coupon-label {
+    font-family: 'Jost', sans-serif;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    color: #b09a88;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .coupon-code {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    color: #1a2a3a;
+    margin-bottom: 6px;
+  }
+
+  .coupon-detail {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    color: #8a7a6a;
+    margin-bottom: 20px;
+  }
+
+  /* Footer */
+  .footer {
+    background-color: #1a2a3a;
+    padding: 32px 48px;
+    text-align: center;
+    border-radius: 0 0 4px 4px;
+  }
+
+  .footer-sign {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #d4b896;
+    margin-bottom: 4px;
+  }
+
+  .footer-brand {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    color: #d4b896;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .footer-divider {
+    width: 30px;
+    height: 1px;
+    background: #d4b896;
+    margin: 16px auto;
+    opacity: 0.3;
+  }
+
+  .footer-ig {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: #8a9aaa;
+    text-decoration: none;
+  }
+
+  .footer-legal {
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-weight: 300;
+    color: #4a5a6a;
+    line-height: 1.7;
+    margin-top: 20px;
+  }
+
+  .footer-legal a {
+    color: #6a7a8a;
+    text-decoration: underline;
+  }
+
+  /* Ornament */
+  .ornament {
+    text-align: center;
+    color: #d4b896;
+    font-size: 18px;
+    margin: 8px 0;
+    letter-spacing: 8px;
+    opacity: 0.6;
+  }
+
+  @media only screen and (max-width: 480px) {
+    .body { padding: 32px 24px; }
+    .header { padding: 32px 24px 24px; }
+    .footer { padding: 28px 24px; }
+    .intro-text { font-size: 20px; }
+    .coupon-code { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo-wordmark">Azul Joias</div>
+    <div class="logo-sub">Prata 925 &nbsp;&bull;&nbsp; Feito para você</div>
+    <div class="header-divider"></div>
+  </div>
+
+  <!-- Tagline Banner -->
+  <div class="tagline-banner">
+    <p>Você merece brilhar hoje — e sempre</p>
+  </div>
+
+  <!-- Body -->
+  <div class="body">
+
+    <p class="greeting">Olá, [Nome]!</p>
+
+    <p class="intro-text">Que bom ter você aqui.</p>
+
+    <p class="body-text">
+      A gente criou esse espaço porque acredita que joia boa não é só aquela que fica guardada para uma ocasião especial. É a que você coloca todo dia, que combina com quem você é — e que faz você se sentir bem só de olhar no espelho.
+    </p>
+
+    <!-- Story -->
+    <div class="section-heading">
+      <div class="section-heading-line"></div>
+      <span class="section-heading-text">Uma história rápida</span>
+      <div class="section-heading-line"></div>
+    </div>
+
+    <div class="story-block">
+      <p>"Parecia que eu tinha chegado mais pronta."</p>
+    </div>
+
+    <p class="body-text">
+      Outro dia uma cliente nos escreveu dizendo que usou o colar dela pela primeira vez numa reunião de trabalho. É exatamente isso que a Azul Joias quer para você.
+    </p>
+
+    <!-- New arrivals -->
+    <div class="section-heading">
+      <div class="section-heading-line"></div>
+      <span class="section-heading-text">O que chegou de novo</span>
+      <div class="section-heading-line"></div>
+    </div>
+
+    <p class="body-text">
+      Esta semana temos peças que a gente garante que você vai querer ver. Detalhes que fazem diferença — pedras com aquele brilho inconfundível, prata 925 que não escurece e não alarga.
+    </p>
+
+    <div class="cta-wrap">
+      <a href="https://www.azuljoias.com.br" class="cta-btn">Ver as novidades</a>
+    </div>
+
+    <!-- Tip -->
+    <div class="section-heading">
+      <div class="section-heading-line"></div>
+      <span class="section-heading-text">Dica da semana</span>
+      <div class="section-heading-line"></div>
+    </div>
+
+    <div class="tip-block">
+      <div class="tip-label">Cuidado &amp; conservação</div>
+      <div class="tip-title">Como conservar sua prata 925</div>
+      <p class="body-text" style="margin-bottom:0">
+        Prata 925 é durável, mas pede um cuidado simples: guarde as peças separadas, de preferência num saquinho ou caixinha individual. Evita o escurecimento e os arranhões. Simples assim — e sua joia fica linda por muito mais tempo.
+      </p>
+    </div>
+
+    <!-- Coupon -->
+    <div class="section-heading">
+      <div class="section-heading-line"></div>
+      <span class="section-heading-text">Só para quem está aqui</span>
+      <div class="section-heading-line"></div>
+    </div>
+
+    <div class="coupon-block">
+      <div class="coupon-label">Desconto exclusivo desta semana</div>
+      <div class="coupon-code">AZUL10</div>
+      <div class="coupon-detail">10% off em qualquer peça &nbsp;·&nbsp; Válido até [data]</div>
+      <a href="https://www.azuljoias.com.br" class="cta-btn">Usar meu desconto agora</a>
+    </div>
+
+    <div class="ornament" style="margin-top:32px">&#10022; &nbsp; &#10022; &nbsp; &#10022;</div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="footer-sign">Com carinho,</div>
+    <div class="footer-brand">Equipe Azul Joias</div>
+    <div class="footer-divider"></div>
+    <a href="https://instagram.com/azuljoiasbrasil" class="footer-ig">@azuljoiasbrasil</a>
+    <div class="footer-legal">
+      Você está recebendo esse e-mail porque se cadastrou em azuljoias.com.br.<br>
+      Não quer mais receber? <a href="#">Cancelar inscrição</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
